@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>Degisim</AssemblyName>
+    <RootNamespace>Degisim</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon Condition="Exists('degisim.ico')">degisim.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Authors>Ege Ertekin</Authors>
+    <Company>Ege Ertekin</Company>
+    <Product>Değişim</Product>
+    <AssemblyTitle>Değişim</AssemblyTitle>
+    <Description>Dairesel panelli dosya dönüştürücü</Description>
+    <Copyright>© 2026 Ege Ertekin</Copyright>
+    <NoWarn>$(NoWarn);WFO0003;WFAC010</NoWarn>
+    <SatelliteResourceLanguages>tr</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <Using Include="System.IO" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- 6.5 ve sonrası AGPL/ticari lisanslı ve anahtar istiyor; 6.2.4 son MIT sürümü. Yükseltme. -->
+    <PackageReference Include="PDFsharp" Version="[6.2.4]" />
+  </ItemGroup>
+</Project>

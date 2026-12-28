@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+
+# Paketlenmiş uygulama ve model: Releases sayfasına yüklenir
+/uygulama/
+*.onnx
