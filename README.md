@@ -11,6 +11,8 @@ PDF, Word, görsel, video, ses: hepsi tek kısayolda, hepsi kendi bilgisayarınd
 ![.NET 8](https://img.shields.io/badge/.NET-8-A77BF3)
 ![Lisans](https://img.shields.io/badge/lisans-MIT-35B871)
 
+### [⬇ Degisim.exe indir](https://github.com/Egertekin1016/degisim/releases/latest/download/Degisim.exe)
+
 <img src="docs/tanitim.gif" width="480" alt="Dosyayı seçip Ctrl + sol Alt'a basınca açılan dairesel panel">
 
 </div>
@@ -89,6 +91,15 @@ Simgeye sağ tıkla → **Ayarlar**. Kısayolu ve kaliteyi değiştirebilir, kul
 | Windows'ta Türkçe dil paketi | Türkçe metin tanıma |
 
 ## Kurulum
+
+1. [Degisim.exe](https://github.com/Egertekin1016/degisim/releases/latest/download/Degisim.exe) dosyasını indir (27 MB). Kurulum yok, istediğin klasöre koyup çalıştır.
+2. Açılmazsa [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) (x64) kur.
+3. Video ve ses için ffmpeg'i kur: `winget install Gyan.FFmpeg`
+
+> [!NOTE]
+> Uygulamanın dijital imzası yok, bu yüzden Windows ilk açılışta "bilinmeyen yayımcı" uyarısı gösterebilir. Yalnızca bu sayfadan indirdiysen **Ek bilgi → Yine de çalıştır** ile açabilir, istersen aşağıdaki gibi kendin derleyebilirsin. Dosyanın SHA-256 özeti [sürüm sayfasında](https://github.com/Egertekin1016/degisim/releases/latest).
+
+### Kaynaktan derleme
 
 [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) kuruluyken depoyu indir ve klasöründe şunu çalıştır:
 
